@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.90%",
-    "time": 3860,
-    "timeDay": 5529,
-    "timeWeek": 4229,
-    "timeMonth": 4048,
-    "timeYear": 3909,
+    "time": 3863,
+    "timeDay": 4990,
+    "timeWeek": 4462,
+    "timeMonth": 4105,
+    "timeYear": 3914,
     "dailyMinutesDown": {
       "2025-12-31": 31,
       "2026-01-30": 26,
@@ -35,13 +35,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 742,
-    "timeDay": 717,
+    "timeDay": 737,
     "timeWeek": 690,
-    "timeMonth": 728,
+    "timeMonth": 726,
     "timeYear": 738,
-    "dailyMinutesDown": {
-      "2025-12-18": 21
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Admin Portal",
@@ -55,13 +53,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 738,
-    "timeDay": 866,
-    "timeWeek": 728,
-    "timeMonth": 731,
+    "timeDay": 836,
+    "timeWeek": 737,
+    "timeMonth": 733,
     "timeYear": 736,
-    "dailyMinutesDown": {
-      "2025-12-18": 21
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Assurara Portal",
@@ -75,13 +71,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 737,
-    "timeDay": 729,
-    "timeWeek": 696,
+    "timeDay": 759,
+    "timeWeek": 698,
     "timeMonth": 727,
     "timeYear": 735,
-    "dailyMinutesDown": {
-      "2025-12-18": 21
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Backend Service",
@@ -89,15 +83,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.ikooworld.com.ico",
     "slug": "backend-service",
     "status": "up",
-    "uptime": "98.59%",
+    "uptime": "98.60%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.59%",
+    "uptimeYear": "98.66%",
     "time": 732,
-    "timeDay": 762,
-    "timeWeek": 729,
-    "timeMonth": 726,
+    "timeDay": 774,
+    "timeWeek": 730,
+    "timeMonth": 727,
     "timeYear": 730,
     "dailyMinutesDown": {
       "2026-02-03": 328,
